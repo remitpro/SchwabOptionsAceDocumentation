@@ -1719,21 +1719,24 @@
 <h3 id="multi-tenancy-team-collaboration">🏢 <strong>Multi-Tenancy &amp; Team Collaboration</strong></h3>
 <ul>
 <li><strong>Organization Workspaces</strong>: Create team accounts with shared resources</li>
-<li><strong>Role-Based Access Control</strong>: Owner, Admin, Member, and Viewer roles</li>
-<li><strong>Team Management</strong>: Invite members, manage permissions, track seats</li>
-<li><strong>Shared Journals &amp; Watchlists</strong>: Collaborate with your trading team</li>
+<li><strong>Institutional RBAC</strong>: Specialized roles including <strong>Auditor</strong> (read-only) and <strong>Trader</strong> (live access)</li>
+<li><strong>Team Management</strong>: Invite members, manage permissions, and track workspace seat usage</li>
+<li><strong>Shared Journals &amp; Watchlists</strong>: Collaborate with your trading team with full accountability</li>
 </ul>
 <h3 id="enterprise-security-compliance">🔒 <strong>Enterprise Security &amp; Compliance</strong></h3>
 <ul>
-<li><strong>Audit Logging</strong>: Track all sensitive actions for compliance</li>
-<li><strong>API Key Management</strong>: Secure programmatic access with rate limiting</li>
-<li><strong>Session Management</strong>: Secure authentication with Clerk</li>
-<li><strong>Data Encryption</strong>: At rest and in transit</li>
+<li><strong>Audit Logging</strong>: Traceable ledger of system-wide actions for compliance</li>
+<li><strong>Trade Signing (MFA)</strong>: Require verification codes for live trade execution</li>
+<li><strong>Dynamic Risk Limits</strong>: Enforce per-trader caps on <strong>Net Delta</strong>, <strong>Daily Loss</strong>, and <strong>Position Size</strong></li>
+<li><strong>API Key Management</strong>: Secure programmatic access with hashed storage and rate limiting</li>
+<li><strong>Session Management</strong>: Zero-trust authentication powered by Clerk</li>
 </ul>
 <h2 id="key-trading-features">🚀 Key Trading Features</h2>
 <h3 id="intelligent-dashboard">📊 <strong>Intelligent Dashboard</strong></h3>
 <p>A centralized hub for your trading day, featuring:
 -   <strong>Daily Strategy Recommendations</strong>: Actionable trade ideas selected by our algorithm based on market sentiment and volatility.
+-   <strong>Account Cluster Analytics</strong>: Visualized aggregation of multiple brokerages into logical clusters with <strong>Aggregated Greeks</strong> (Delta, Gamma, Theta, Vega).
+-   <strong>Market Shock Simulator</strong>: Real-time "What-If" analysis to project cluster PnL impact of market price shocks (-30% to +30%).
 -   <strong>Performance Metrics &amp; Analytics</strong>: Real-time tracking of P&amp;L, Win Rate, and a dedicated <strong>Portfolio Analytics</strong> page with equity growth curves.
 -   <strong>Greeks Workstation</strong>: A professional 5-dimensional risk suite including Gamma Exposure (GEX), Volatility Smile (Skew), and Risk Heatmaps.
 -   <strong>Market Intelligence</strong>: Aggregated news, economic calendar, and an AI-driven <strong>Fear &amp; Greed Meter</strong>.</p>

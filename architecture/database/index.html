@@ -582,6 +582,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#organizationmember" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        OrganizationMember
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#brokeraccount" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1404,6 +1415,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#organizationmember" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        OrganizationMember
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#brokeraccount" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1639,6 +1661,11 @@
 <td style="text-align: left;">String</td>
 <td style="text-align: left;">User's risk setting (<code>Low</code>, <code>Medium</code>, <code>High</code>).</td>
 </tr>
+<tr>
+<td style="text-align: left;"><code>mfaEnabled</code></td>
+<td style="text-align: left;">Boolean</td>
+<td style="text-align: left;">Whether MFA is required for trade signing.</td>
+</tr>
 </tbody>
 </table>
 <h3 id="organization">Organization</h3>
@@ -1671,6 +1698,39 @@
 <td style="text-align: left;"><code>subscriptionTier</code></td>
 <td style="text-align: left;">String</td>
 <td style="text-align: left;"><code>free</code>, <code>pro</code>, or <code>enterprise</code>.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="organizationmember">OrganizationMember</h3>
+<p>Links users to organizations with specific institutional roles.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Field</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>id</code></td>
+<td style="text-align: left;">String (UUID)</td>
+<td style="text-align: left;">Primary Key.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>organizationId</code></td>
+<td style="text-align: left;">String (FK)</td>
+<td style="text-align: left;">Links to the <code>Organization</code>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>userId</code></td>
+<td style="text-align: left;">String (FK)</td>
+<td style="text-align: left;">Links to the <code>User</code>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>role</code></td>
+<td style="text-align: left;">String</td>
+<td style="text-align: left;">Role (<code>owner</code>, <code>admin</code>, <code>trader</code>, <code>auditor</code>, <code>member</code>, <code>viewer</code>).</td>
 </tr>
 </tbody>
 </table>
@@ -1792,6 +1852,16 @@
 <td style="text-align: left;"><code>ticker</code></td>
 <td style="text-align: left;">String</td>
 <td style="text-align: left;">Underlying symbol (e.g., <code>SPY</code>).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>accountId</code></td>
+<td style="text-align: left;">String (FK)</td>
+<td style="text-align: left;">Links to the specific <code>BrokerAccount</code>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>organizationId</code></td>
+<td style="text-align: left;">String (FK)</td>
+<td style="text-align: left;">Links to the <code>Organization</code> for team journals.</td>
 </tr>
 <tr>
 <td style="text-align: left;"><code>pnl</code></td>

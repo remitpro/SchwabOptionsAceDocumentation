@@ -1623,7 +1623,9 @@
 -   <strong>Watchlist</strong>: User-monitored tickers with custom notes.
 -   <strong>StrategyRecommendation</strong>: Daily AI recommendations with nested <code>legs</code> (JSON).
 -   <strong>Organization</strong>: Multi-tenant organization model.
+-   <strong>OrganizationMember</strong>: Defines user roles (<code>owner</code>, <code>admin</code>, <code>trader</code>, <code>auditor</code>, <code>member</code>, <code>viewer</code>).
 -   <strong>AuditLog</strong>: Global ledger of system-wide actions.
+-   <strong>TradeVerification</strong>: (TBP) Stores temporary MFA verification states.
 -   <strong>Notification</strong>: In-app user notifications.
 -   <strong>NotificationPreference</strong>: Granular user communication settings.</p>
 <h2 id="intelligence-administrative-systems">Intelligence &amp; Administrative Systems</h2>
@@ -1664,7 +1666,8 @@
 <p><strong>Current Roadmap</strong>:
 -   Integrate real-time quote feeds via WebSocket.
 -   Add custom Greeks Greeks solver using Black-Scholes formulas for real-time risk calibration.
--   Implement Enterprise-grade User Access Control (RBAC) in the Admin portal.</p>
+-   Implement dynamic risk limits/caps for Trader roles.
+-   Automated reporting for Auditor roles.</p>
 
 
 
